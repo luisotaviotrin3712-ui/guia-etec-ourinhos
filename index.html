@@ -5,103 +5,534 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Conheça a Etec de Ourinhos, seus cursos técnicos, áreas profissionais e oportunidades.">
+    <meta name="description" content="Guia Etec Ourinhos: conheça cursos técnicos, áreas profissionais, mercado de trabalho e informações sobre a educação técnica em Ourinhos.">
 
-    <title>Guia Etec Ourinhos | Portal Educacional</title>
+    <meta name="theme-color" content="#111111">
+
+    <title>Guia Etec Ourinhos — Conhecimento abre caminhos</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <header>
-        <a href="index.html" class="logo">
-            GUIA <span>ETEC</span>
-        </a>
+    <div class="top-line"></div>
 
-        <nav>
-            <a href="#inicio">Início</a>
-            <a href="#cursos">Cursos</a>
-            <a href="#escola">A escola</a>
-        </nav>
+    <header class="header">
+        <div class="container header-content">
+
+            <a href="#inicio" class="brand">
+                <span class="brand-icon">G.</span>
+                <span>
+                    GUIA ETEC
+                    <small>OURINHOS · SP</small>
+                </span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Abrir menu" aria-expanded="false">
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="navigation" id="navigation">
+                <a href="#inicio">Início</a>
+                <a href="#cursos">Cursos</a>
+                <a href="#conteudos">Conteúdos</a>
+                <a href="#escola">A escola</a>
+            </nav>
+
+            <a href="#cursos" class="header-button">
+                Explorar <span>↗</span>
+            </a>
+
+        </div>
     </header>
 
     <main>
 
-        <section class="hero" id="inicio">
+        <!-- DESTAQUE PRINCIPAL -->
+
+        <section class="hero container" id="inicio">
+
             <div class="hero-content">
-                <span class="tag">PORTAL EDUCACIONAL INDEPENDENTE</span>
 
-                <h1>Conhecimento que abre caminhos.</h1>
+                <div class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    UM GUIA SOBRE EDUCAÇÃO PROFISSIONAL
+                </div>
 
-                <p>
-                    Descubra os cursos da Etec de Ourinhos,
-                    conheça as profissões e explore novas
-                    possibilidades para o seu futuro.
+                <h1>
+                    O próximo capítulo
+                    da sua história
+                    <span>começa aqui.</span>
+                </h1>
+
+                <p class="hero-description">
+                    Conheça os cursos técnicos, descubra novas
+                    áreas profissionais e explore as possibilidades
+                    de construir seu futuro em Ourinhos.
                 </p>
 
-                <a href="#cursos" class="button">
-                    Conhecer os cursos →
-                </a>
+                <div class="hero-actions">
+                    <a href="#cursos" class="button-primary">
+                        Descobrir cursos <span>↗</span>
+                    </a>
+
+                    <a href="#sobre" class="button-text">
+                        Conheça o projeto
+                    </a>
+                </div>
+
+                <div class="hero-bottom">
+                    <span>INFORMAÇÃO</span>
+                    <span>EDUCAÇÃO</span>
+                    <span>OPORTUNIDADES</span>
+                </div>
+
             </div>
+
+            <div class="hero-visual">
+
+                <div class="hero-image">
+                    <img
+                        src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1100&q=85"
+                        alt="Estudantes em ambiente universitário"
+                    >
+
+                    <div class="image-caption">
+                        <span>EDUCAÇÃO E FUTURO</span>
+                        <span>01 / 04</span>
+                    </div>
+                </div>
+
+                <div class="visual-note">
+                    <span class="note-symbol">✳</span>
+                    <span>Conhecimento<br>transforma caminhos.</span>
+                </div>
+
+                <div class="vertical-text">
+                    GUIA INDEPENDENTE · OURINHOS
+                </div>
+
+            </div>
+
         </section>
 
-        <section class="sobre" id="escola">
-            <span class="tag">CONHEÇA A UNIDADE</span>
+        <!-- APRESENTAÇÃO -->
 
-            <h2>Etec de Ourinhos</h2>
+        <section class="intro-section" id="sobre">
 
-            <p>
-                Um guia para quem deseja conhecer a
-                escola, suas formações e oportunidades
-                de educação profissional.
-            </p>
-        </section>
+            <div class="container intro-grid">
 
-        <section class="cursos" id="cursos">
-            <span class="tag">FORMAÇÃO PROFISSIONAL</span>
+                <div class="section-number">
+                    01 <span>— SOBRE O PROJETO</span>
+                </div>
 
-            <h2>Explore os cursos</h2>
+                <div class="intro-content">
+                    <h2>
+                        Informação para
+                        <span>escolher melhor.</span>
+                    </h2>
 
-            <p>
-                Encontre informações sobre as formações
-                e descubra qual área combina com seus
-                interesses.
-            </p>
-
-            <input
-                type="search"
-                id="pesquisa"
-                placeholder="Pesquisar curso..."
-            >
-
-            <div id="listaCursos">
-                <article class="card-curso">
-                    <h3>Catálogo em construção</h3>
                     <p>
-                        Em breve, informações sobre os
-                        cursos da Etec de Ourinhos.
+                        Encontrar um curso, entender uma profissão
+                        e conhecer as oportunidades de formação
+                        nem sempre é simples.
                     </p>
-                </article>
+
+                    <p>
+                        O Guia Etec Ourinhos nasce com a proposta
+                        de reunir informações em um só lugar,
+                        apresentando conteúdos claros sobre cursos
+                        técnicos, profissões e educação profissional.
+                    </p>
+
+                    <a href="#conteudos" class="underlined-link">
+                        Conheça nossos conteúdos ↗
+                    </a>
+                </div>
+
+                <div class="intro-illustration">
+                    <div class="illustration-circle"></div>
+                    <div class="illustration-square"></div>
+                    <span class="illustration-text">IDEIAS<br>EM MOVIMENTO.</span>
+                    <span class="illustration-star">✳</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CURSOS -->
+
+        <section class="courses-section container" id="cursos">
+
+            <div class="section-heading">
+
+                <div>
+                    <div class="eyebrow">
+                        <span class="eyebrow-line"></span>
+                        FORMAÇÃO PROFISSIONAL
+                    </div>
+
+                    <h2>Explore novos<br><span>horizontes.</span></h2>
+                </div>
+
+                <p>
+                    Descubra diferentes áreas de formação
+                    e conheça as possibilidades de cada
+                    caminho profissional.
+                </p>
+
+            </div>
+
+            <div class="search-box">
+                <span>⌕</span>
+                <input
+                    type="search"
+                    id="pesquisa"
+                    placeholder="Pesquisar áreas ou assuntos..."
+                    aria-label="Pesquisar conteúdos"
+                >
+                <span class="search-label">PESQUISAR</span>
+            </div>
+
+            <div class="area-grid" id="listaCursos">
+
+                <a href="#conteudos" class="area-card searchable"
+                    data-search="indústria mecânica eletrotécnica soldagem produção">
+
+                    <div class="area-top">
+                        <span>01 / INDÚSTRIA</span>
+                        <span class="area-arrow">↗</span>
+                    </div>
+
+                    <div class="area-icon">⚙</div>
+
+                    <h3>Indústria e<br>tecnologia</h3>
+
+                    <p>
+                        Conheça áreas ligadas à produção,
+                        manutenção e tecnologia industrial.
+                    </p>
+
+                    <span class="area-link">EXPLORAR ÁREA ↗</span>
+                </a>
+
+                <a href="#conteudos" class="area-card searchable"
+                    data-search="saúde enfermagem biotecnologia cuidados">
+
+                    <div class="area-top">
+                        <span>02 / SAÚDE</span>
+                        <span class="area-arrow">↗</span>
+                    </div>
+
+                    <div class="area-icon">✳</div>
+
+                    <h3>Saúde e<br>ciências</h3>
+
+                    <p>
+                        Explore conhecimentos relacionados
+                        à saúde, pesquisa e ciências.
+                    </p>
+
+                    <span class="area-link">EXPLORAR ÁREA ↗</span>
+                </a>
+
+                <a href="#conteudos" class="area-card searchable"
+                    data-search="gestão administração recursos humanos negócios">
+
+                    <div class="area-top">
+                        <span>03 / GESTÃO</span>
+                        <span class="area-arrow">↗</span>
+                    </div>
+
+                    <div class="area-icon">▤</div>
+
+                    <h3>Gestão e<br>negócios</h3>
+
+                    <p>
+                        Descubra áreas relacionadas
+                        à administração e organização.
+                    </p>
+
+                    <span class="area-link">EXPLORAR ÁREA ↗</span>
+                </a>
+
+                <a href="#conteudos" class="area-card searchable"
+                    data-search="design interiores comunicação artes criatividade">
+
+                    <div class="area-top">
+                        <span>04 / CRIATIVIDADE</span>
+                        <span class="area-arrow">↗</span>
+                    </div>
+
+                    <div class="area-icon">◈</div>
+
+                    <h3>Design e<br>criatividade</h3>
+
+                    <p>
+                        Conheça campos que envolvem
+                        criação, estética e comunicação.
+                    </p>
+
+                    <span class="area-link">EXPLORAR ÁREA ↗</span>
+                </a>
+
+            </div>
+
+            <p class="search-feedback" id="searchFeedback" aria-live="polite"></p>
+
+            <p class="disclaimer">
+                As áreas acima são categorias de exploração,
+                não uma lista oficial de cursos disponíveis.
+            </p>
+
+        </section>
+
+        <!-- CONTEÚDOS -->
+
+        <section class="content-section" id="conteudos">
+
+            <div class="container">
+
+                <div class="content-heading">
+
+                    <div>
+                        <div class="eyebrow">
+                            <span class="eyebrow-line"></span>
+                            REVISTA GUIA ETEC
+                        </div>
+
+                        <h2>Conhecimento<br><span>em pauta.</span></h2>
+                    </div>
+
+                    <p>
+                        Conteúdos para entender a formação técnica,
+                        conhecer profissões e tomar decisões
+                        com mais informação.
+                    </p>
+
+                </div>
+
+                <div class="article-grid">
+
+                    <article class="article-card searchable"
+                        data-search="curso técnico escolher profissão formação">
+
+                        <a href="#escola" class="article-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=850&q=85"
+                                alt="Estudantes estudando juntos"
+                                loading="lazy"
+                            >
+                            <span class="article-category">FORMAÇÃO</span>
+                        </a>
+
+                        <div class="article-info">
+                            <span class="article-meta">GUIA DE ESTUDOS · 01</span>
+
+                            <h3>
+                                Como escolher um curso técnico?
+                            </h3>
+
+                            <p>
+                                Entenda o que considerar antes
+                                de escolher uma formação.
+                            </p>
+
+                            <a href="#escola" class="article-link">
+                                CONHECER ASSUNTO ↗
+                            </a>
+                        </div>
+
+                    </article>
+
+                    <article class="article-card searchable"
+                        data-search="mercado trabalho carreira profissão emprego">
+
+                        <a href="#escola" class="article-image illustration-image">
+                            <div class="editorial-graphic">
+                                <span>FUTURO</span>
+                                <strong>+</strong>
+                                <span>PROFISSÃO</span>
+                            </div>
+                            <span class="article-category">CARREIRA</span>
+                        </a>
+
+                        <div class="article-info">
+                            <span class="article-meta">MERCADO DE TRABALHO · 02</span>
+
+                            <h3>
+                                Formação técnica e mercado de trabalho
+                            </h3>
+
+                            <p>
+                                Conheça a relação entre aprendizado
+                                profissional e oportunidades.
+                            </p>
+
+                            <a href="#escola" class="article-link">
+                                CONHECER ASSUNTO ↗
+                            </a>
+                        </div>
+
+                    </article>
+
+                    <article class="article-card searchable"
+                        data-search="etec vestibulinho inscrição escola ensino técnico">
+
+                        <a href="#escola" class="article-image">
+                            <img
+                                src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=850&q=85"
+                                alt="Ambiente de ensino"
+                                loading="lazy"
+                            >
+                            <span class="article-category">EDUCAÇÃO</span>
+                        </a>
+
+                        <div class="article-info">
+                            <span class="article-meta">VIDA ESCOLAR · 03</span>
+
+                            <h3>
+                                Conhecendo a educação técnica
+                            </h3>
+
+                            <p>
+                                Entenda como funciona essa modalidade
+                                de formação profissional.
+                            </p>
+
+                            <a href="#escola" class="article-link">
+                                CONHECER ASSUNTO ↗
+                            </a>
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <p class="editorial-note">
+                    CONTEÚDOS EDITORIAIS EM DESENVOLVIMENTO.
+                    NOVOS GUIAS SERÃO PUBLICADOS AQUI.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- ESCOLA -->
+
+        <section class="school-section container" id="escola">
+
+            <div class="school-image">
+                <img
+                    src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1000&q=85"
+                    alt="Edifício educacional ilustrativo"
+                    loading="lazy"
+                >
+                <span>IMAGEM ILUSTRATIVA</span>
+            </div>
+
+            <div class="school-content">
+
+                <div class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    EDUCAÇÃO EM OURINHOS
+                </div>
+
+                <h2>Conheça a<br><span>Etec de Ourinhos.</span></h2>
+
+                <p>
+                    Um espaço dedicado a reunir informações
+                    sobre a Etec Jacinto Ferreira de Sá,
+                    sua história, seus cursos e suas
+                    oportunidades de formação.
+                </p>
+
+                <p class="school-note">
+                    As informações institucionais e os dados
+                    oficiais serão publicados após verificação
+                    nas fontes da escola e do Centro Paula Souza.
+                </p>
+
+                <a href="https://www.cps.sp.gov.br/"
+                    target="_blank" rel="noopener noreferrer"
+                    class="button-primary">
+                    Centro Paula Souza ↗
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- CHAMADA FINAL -->
+
+        <section class="final-section">
+            <div class="container final-content">
+
+                <span>GUIA ETEC OURINHOS · 2026</span>
+
+                <h2>
+                    O conhecimento<br>
+                    abre <em>caminhos.</em>
+                </h2>
+
+                <p>
+                    Informação, formação e novas possibilidades.
+                </p>
+
+                <a href="#inicio" class="final-link">
+                    VOLTAR AO INÍCIO ↑
+                </a>
+
             </div>
         </section>
 
     </main>
 
-    <footer>
-        <h3>GUIA ETEC OURINHOS</h3>
+    <!-- RODAPÉ -->
 
-        <p>
-            Informação para quem busca conhecimento
-            e oportunidades.
-        </p>
+    <footer class="footer">
+        <div class="container">
 
-        <small>
-            Projeto independente, sem vínculo oficial
-            com a instituição.
-        </small>
+            <div class="footer-top">
 
-        <p>© 2026 Guia Etec Ourinhos</p>
+                <a href="#inicio" class="brand footer-brand">
+                    <span class="brand-icon">G.</span>
+                    <span>
+                        GUIA ETEC
+                        <small>OURINHOS · SP</small>
+                    </span>
+                </a>
+
+                <p>
+                    Um portal independente de informação
+                    sobre educação profissional.
+                </p>
+
+                <a href="#inicio" class="back-top">VOLTAR AO TOPO ↑</a>
+
+            </div>
+
+            <div class="footer-bottom">
+
+                <span>© <span id="year">2026</span> GUIA ETEC OURINHOS</span>
+
+                <span>
+                    Projeto independente, sem vínculo oficial
+                    com a instituição.
+                </span>
+
+            </div>
+
+        </div>
     </footer>
 
     <script src="script.js"></script>
