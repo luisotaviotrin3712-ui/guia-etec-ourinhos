@@ -1,0 +1,22 @@
+
+const pesquisa = document.getElementById("pesquisa");
+
+const cursos = document.querySelectorAll(".card-curso");
+
+pesquisa.addEventListener("input", function() {
+
+    const termo = pesquisa.value.toLowerCase();
+
+    cursos.forEach(function(curso) {
+
+        const conteudo = curso.textContent.toLowerCase();
+
+        if (conteudo.includes(termo)) {
+            curso.style.display = "block";
+        } else {
+            curso.style.display = "none";
+        }
+
+    });
+
+});
