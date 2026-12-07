@@ -1032,6 +1032,7 @@ button, input {
         scroll-behavior: auto !important;
         transition: none !important;
     }
+
 }
 [hidden] {
     display: none !important;
